@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Search Puzzle Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Word Search Puzzle Generator</h1>
+    </header>
+    <main>
+        <section id="input-section">
+            <label for="words-input">Enter words (comma-separated, e.g., apple,banana,cherry):</label>
+            <input type="text" id="words-input" placeholder="apple,banana,cherry">
+            <button id="generate-btn">Generate Puzzle</button>
+            <button id="reset-btn">Reset</button>
+        </section>
+        <section id="puzzle-section">
+            <div id="empty-state" style="display: none; text-align: center; margin-bottom: 20px;">
+                <p>No puzzle generated yet. Enter words and click "Generate Puzzle" to start.</p>
+            </div>
+            <div id="grid-container">
+                <table id="puzzle-grid">
+                    <!-- Grid will be populated by JavaScript -->
+                </table>
+            </div>
+            <div id="words-list-container">
+                <h2>Words to Find:</h2>
+                <ul id="words-list">
+                    <!-- Words list will be populated by JavaScript -->
+                </ul>
+            </div>
+        </section>
+        <section id="instructions">
+            <p>Click on cells in the grid to select and highlight found words. Green cells are permanently highlighted.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
